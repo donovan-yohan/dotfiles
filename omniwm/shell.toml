@@ -1,0 +1,15 @@
+# OmniShell selector. For an existing shell.toml, merge these keys instead.
+profile = "celestial"
+
+[profiles.celestial]
+theme = "forest-gold"
+# Long rotated window titles can collide with the bottom group on a side bar.
+center = []
+# Give workspace chips room; use Control Center for Wi-Fi and other controls.
+trailing = ["battery-details", "control-center", "clock", "power"]
+
+[profiles.celestial.workspaceBar]
+hideInNativeFullscreen = true
+hoverPreviewsEnabled = false
+# Keep actual app icons without repeating the same app within a workspace.
+deduplicateAppIcons = true

@@ -1,0 +1,26 @@
+/* Palette adapted from windots/terminal/Walnut-Night.json. */
+:root {
+  --apollo-theme-name: "Rainlight Walnut Night";
+  --apollo-theme-description: "Warm walnut, apricot accents and soft cream text.";
+  --apollo-theme-appearance: dark;
+  --apollo-surface-color: #302823;
+  --apollo-elevated-surface-color: #3f322b;
+  --apollo-panel-color: #302823;
+  --apollo-bar-color: #201b18;
+  --apollo-border-color: #705a4a;
+  --apollo-separator-color: #5a4538;
+  --apollo-text-color: #f3e9d9;
+  --apollo-bar-text-color: #f3e9d9;
+  --apollo-bar-icon-color: #e0d1bf;
+  --apollo-secondary-text-color: #e0d1bf;
+  --apollo-muted-text-color: #a89a8b;
+  --apollo-accent-color: #d9a76e;
+  --apollo-on-accent-color: #201b18;
+  --apollo-secondary-accent-color: #c9abc1;
+  --apollo-link-color: #f4ca90;
+  --apollo-selection-color: #5a4538;
+  --apollo-dock-indicator-color: #d9a76e;
+  --apollo-success-color: #9cad85;
+  --apollo-warning-color: #f4ca90;
+  --apollo-danger-color: #dfa298;
+}

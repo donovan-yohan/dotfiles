@@ -1,0 +1,21 @@
+# From windots/terminal/Walnut-Night.json; ANSI order 0–15.
+background = #201b18
+foreground = #f3e9d9
+cursor-color = #d9a76e
+selection-background = #5a4538
+palette = 0=#302823
+palette = 1=#dfa298
+palette = 2=#9cad85
+palette = 3=#d9a76e
+palette = 4=#a7b4ca
+palette = 5=#c9abc1
+palette = 6=#a8bfc2
+palette = 7=#e0d1bf
+palette = 8=#a89a8b
+palette = 9=#f1b7ac
+palette = 10=#bdc394
+palette = 11=#f4ca90
+palette = 12=#bccae0
+palette = 13=#ddc0d7
+palette = 14=#bddbd5
+palette = 15=#f3e9d9
